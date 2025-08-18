@@ -12,14 +12,15 @@ This Home Assistant custom component allows you to perform SQL operations (INSER
 3. Restart Home Assistant.
 
 ### HACS Installation
+Use this link to directly go to the repository in HACS
 
-1. In HACS, go to "Integrations" and click the three dots in the top right, then "Custom repositories".
-2. Add this repository URL: `https://github.com/hestiia-engineering/hass_sql_request` and select "Integration" as the category.
-3. Install the integration from the HACS UI.
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=hestiia-engineering&repository=hass_sql_request)
+
+_or_
+
+1. In HACS, go to "Integrations" and search **sql rquest**.
+3. Install the integration.
 4. Restart Home Assistant.
-
-> **Note:**  
-> If you do not add this repository as a custom repository in HACS, the integration will not be available for installation via HACS.
 
 ## Configuration
 
